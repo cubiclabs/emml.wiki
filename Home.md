@@ -1,6 +1,6 @@
 The following tags are available:
 
-* em-attributes
+* [em-attributes](em‐attributes)
 * em-body
 * em-button
 * em-column
