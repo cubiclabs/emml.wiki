@@ -1,5 +1,40 @@
+## Getting started
+
+## The emlParser object
+You need to create an instance of the emlParser.cfc. This should be treated as a transient object - you need to create a new object for each email that you want to render.
+
+`eml = new emlParser();`
+
+## Rendering an email
+To generate the HTML for your email, call the `toHTML()` method:
+
+`toHTML( input [, minify, inserts] )`
+
+### Required arguments
+* `input` _string_: the emml to parse and render
+
+### Optional arguments
+* `minify` _boolean default=false_: if set to true, the HTML output is minified
+* `inserts` _struct default={}_: a struct containing keys of placeholders to replace within the rendered HTML. For example, if you passed in {test: "This is my test"}, placeholders `{{:test:}}` within the rendered HTML would be replaced with 'This is my test'.
+
+### Example
+`myHTML = eml.toHTML(myMarkup);`
+
+## emml
+The emlParser is expecting a string comprised of 'em' tags that make up an email render. In its most basic form, this looks like:
+
+```
+<em-eml>
+	<em-body>
+		Hello World
+	</em-body>
+</em-eml>
+```
 
 
+
+
+## Tags
 The following tags are available:
 
 * [em‐attributes](em‐attributes)
