@@ -1,1 +1,40 @@
-em-column
+#em-column
+
+## Attributes
+
+| Attribute | Default | Notes |
+| :-------- | :------ | :---- |
+| align | left |  |
+| background-color |  |  |
+| border |  |  |
+| border-bottom |  |  |
+| border-left |  |  |
+| border-radius |  |  |
+| border-right |  |  |
+| border-top |  |  |
+| color | #000000 |  |
+| css-class |  |  |
+| direction | ltr |  |
+| fluid | true |  |
+| font-family | Arial, sans-serif |  |
+| font-size | 14px |  |
+| font-style |  |  |
+| font-weight |  |  |
+| inner-background-color |  |  |
+| inner-padding |  |  |
+| inner-padding-bottom |  |  |
+| inner-padding-left |  |  |
+| inner-padding-right |  |  |
+| inner-padding-top |  |  |
+| letter-spacing |  |  |
+| line-height | 1 |  |
+| padding |  |  |
+| padding-bottom |  |  |
+| padding-left |  |  |
+| padding-right |  |  |
+| padding-top |  |  |
+| template |  |  |
+| text-decoration |  |  |
+| text-transform |  |  |
+| vertical-align | top |  |
+| width |  |  |
