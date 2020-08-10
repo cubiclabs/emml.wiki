@@ -5,4 +5,4 @@
 em-preview
 | Attribute | Default | Notes |
 | :-------- | :------ | :---- |
-| previewPadding | true |  |
+| previewpadding | true |  |
