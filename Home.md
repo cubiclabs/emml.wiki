@@ -1,4 +1,4 @@
-## Getting started
+## About
 
 This project started as a basic ColdFusion port of the mjml project.
 
