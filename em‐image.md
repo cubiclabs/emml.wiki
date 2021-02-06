@@ -18,7 +18,7 @@ em-image
 | fallback-width |  |  |
 | fluid-on-mobile |  |  |
 | font-size | 13px |  |
-| full-width |  |  |
+| full-width |  | Set to `full-width="full-width"` for the image to scale to fill the available width |
 | height | auto |  |
 | href |  |  |
 | max-height |  |  |
