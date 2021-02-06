@@ -1,6 +1,6 @@
 # em-eml
 
-This is the root tag and must be present. It should contain an `em-head` and an `em-body` tag:
+This is the root tag and must be present. It should contain an `<em-head>` and an `<em-body>` tag:
 
 ```
 <em-eml>
