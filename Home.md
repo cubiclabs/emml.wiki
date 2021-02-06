@@ -1,6 +1,6 @@
 ## About
 
-This project started as a basic ColdFusion port of the mjml project.
+This project started as a basic ColdFusion port of the [mjml project](https://mjml.io/).
 
 It is used to parse a simple email markup language to simplify the process of creating responsive email templates that look great in as many email clients as possible - both mobile and desktop.
 
@@ -45,21 +45,21 @@ The emlParser is expecting a string comprised of 'em' tags that make up an email
 ## Tags
 The following tags are available:
 
-* [em‐attributes](em‐attributes)
-* [em-body](em‐body)
-* [em-button](em‐button)
-* [em-column](em‐column)
-* [em-divider](em‐divider)
-* [em-eml](em‐eml)
-* [em-head](em‐head)
-* [em-hspace](em‐hspace)
-* [em-image](em‐image)
-* [em-preview](em‐preview)
-* [em-row](em‐row)
-* [em-section](em‐section)
-* [em-spacer](em‐spacer)
-* [em-style](em‐style)
-* [em-table](em‐table)
-* [em-td](em‐td)
-* [em-text](em‐text)
-* [em-title](em‐title)
+* [em‐attributes](https://github.com/cubiclabs/emml/wiki/em‐attributes)
+* [em-body](https://github.com/cubiclabs/emml/wiki/em‐body)
+* [em-button](https://github.com/cubiclabs/emml/wiki/em‐button)
+* [em-column](https://github.com/cubiclabs/emml/wiki/em‐column)
+* [em-divider](https://github.com/cubiclabs/emml/wiki/em‐divider)
+* [em-eml](https://github.com/cubiclabs/emml/wiki/em‐eml)
+* [em-head](https://github.com/cubiclabs/emml/wiki/em‐head)
+* [em-hspace](https://github.com/cubiclabs/emml/wiki/em‐hspace)
+* [em-image](https://github.com/cubiclabs/emml/wiki/em‐image)
+* [em-preview](https://github.com/cubiclabs/emml/wiki/em‐preview)
+* [em-row](https://github.com/cubiclabs/emml/wiki/em‐row)
+* [em-section](https://github.com/cubiclabs/emml/wiki/em‐section)
+* [em-spacer](https://github.com/cubiclabs/emml/wiki/em‐spacer)
+* [em-style](https://github.com/cubiclabs/emml/wiki/em‐style)
+* [em-table](https://github.com/cubiclabs/emml/wiki/em‐table)
+* [em-td](https://github.com/cubiclabs/emml/wiki/em‐td)
+* [em-text](https://github.com/cubiclabs/emml/wiki/em‐text)
+* [em-title](https://github.com/cubiclabs/emml/wiki/em‐title)
