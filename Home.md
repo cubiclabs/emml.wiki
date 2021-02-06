@@ -11,7 +11,32 @@ Adobe ColdFusion is not currently supported, but in theory could be if internal 
 ## The emlParser object
 You need to create an instance of the emlParser.cfc. This should be treated as a transient object - you need to create a new object for each email that you want to render.
 
-`eml = new emlParser();`
+`eml = new emlParser( [configuration] );`
+
+### Configuration
+`configuration` is an optional struct that can be used to configure certain aspects of the email render. Default values are:
+
+```
+{
+   breakPoint: 480,
+   compressCSS: true,
+   containerWidth: 600,
+   customTagPath: "",
+   lineLength: 500
+}
+```
+
+For example:
+```
+eml = new eml.emlParser({
+   config: {
+      breakPoint: 400,
+      containerWidth: 700
+   }
+});
+```
+
+
 
 ## Rendering an email
 To generate the HTML for your email, call the `toHTML()` method:
