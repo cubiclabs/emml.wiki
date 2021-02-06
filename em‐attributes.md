@@ -24,7 +24,7 @@ This is used within `<em-head>` to define default attributes for tags and to def
 
 From the example above, all `<em-row>` tags will all be assigned a white background and 5% left and right padding values. All `<em-text>` tags will have the colour, font and padding values specified here.
 
-If a tag specifies a `class="heading`, it will take on the attributes specified in the example '<em-class>' tag.
+If a tag specifies a `class="heading`, it will take on the attributes specified in the example `<em-class>` tag.
 
 
 ## Attributes
