@@ -14,7 +14,7 @@ This is used within `<em-attributes>` to define default attributes for tags that
 </em-attributes>
 ```
 
-Here, if a tag specifies a `class="heading`, it will take on the attributes specified in the example '<em-class>' tag.
+Here, if a tag specifies a `class="heading`, it will take on the attributes specified in the example `<em-class>` tag.
 
 
 ## Attributes
