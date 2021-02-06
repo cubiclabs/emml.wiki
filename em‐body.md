@@ -1,6 +1,19 @@
 # em-body
 
-This define our email body.
+This defines our email body.
+
+```
+<em-eml>
+
+   <em-body>
+
+      <!-- your email content goes in here --->
+
+   </em-body>
+
+</em-eml>
+
+```
 
 ## Attributes
 | Attribute | Default | Notes |
@@ -8,4 +21,4 @@ This define our email body.
 | background-color | | |
 | css-class | | |
 | template | | |
-| width | 600px | |
+| width | 600px | This uses the `containerWidth` property defined in the `emlParser()` configuration |
