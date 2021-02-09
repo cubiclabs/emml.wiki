@@ -1,5 +1,7 @@
 # em-section
 
+This is shorthand for `<em-row section="true">`.
+
 ## Attributes
 
 | Attribute | Default | Notes |
