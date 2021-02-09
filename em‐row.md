@@ -1,5 +1,22 @@
 # em-row
 
+This will expect one or more `<em-column>` as child elements as it contains a 'ghost table' row for Outlook rendering. 
+
+```
+<em-row>
+
+   <em-column>
+      Column A
+   </em-column>
+
+   <em-column>
+      Column B
+   </em-column>
+
+</em-row>
+```
+
+
 ## Attributes
 
 | Attribute | Default | Notes |
@@ -29,7 +46,7 @@
 | padding-left |  |  |
 | padding-right |  |  |
 | padding-top |  |  |
-| section | false |  |
+| section | false | If true, the Outlook 'ghost table' is not inserted, effectively turning this into a `<em-section>` tag where elements other than `<em-column>` can be used |
 | template |  |  |
 | text-align | left |  |
 | valign | top |  |
