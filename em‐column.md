@@ -1,5 +1,12 @@
 # em-column
 
+Defines a column within an `<em-row>` tag.
+
+```
+
+
+```
+
 ## Attributes
 
 | Attribute | Default | Notes |
