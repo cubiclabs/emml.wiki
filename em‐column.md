@@ -3,8 +3,17 @@
 Defines a column within an `<em-row>` tag.
 
 ```
+<em-row>
 
+   <em-column>
+      Column A
+   </em-column>
 
+   <em-column>
+      Column B
+   </em-column>
+
+</em-row>
 ```
 
 ## Attributes
