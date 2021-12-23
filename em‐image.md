@@ -24,6 +24,7 @@ em-image
 | max-height |  |  |
 | max-width |  |  |
 | name |  |  |
+| outlook-hidden|  | Set to 'outlook-hidden' to hide the image to Outlook |
 | padding |  |  |
 | padding-bottom |  |  |
 | padding-left |  |  |
@@ -34,6 +35,7 @@ em-image
 | srcset |  |  |
 | target | _blank |  |
 | template |  |  |
+| text-render| false | Set to true to include the image in the text render |
 | title |  |  |
 | usemap |  |  |
 | width |  |  |
