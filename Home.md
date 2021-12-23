@@ -36,6 +36,7 @@ eml = new eml.emlParser({
 
 | Property | Default | Notes |
 | :-------- | :------ | :---- |
+| allowIncludes | true | Set to `false` to disable the `em-include` tag |
 | breakPoint | 480 | The width in pixels that the css breakpoint occurs |
 | compressCSS | true | If set to true, the CSS gets compressed when the rendered output is minified |
 | containerWidth| 600 |  The width in pixels used for the default width of the `em-body` tag |
@@ -86,6 +87,7 @@ The following tags are available:
 * [em-head](https://github.com/cubiclabs/emml/wiki/em‐head)
 * [em-hspace](https://github.com/cubiclabs/emml/wiki/em‐hspace)
 * [em-image](https://github.com/cubiclabs/emml/wiki/em‐image)
+* [em-include](https://github.com/cubiclabs/emml/wiki/em‐include)
 * [em-preview](https://github.com/cubiclabs/emml/wiki/em‐preview)
 * [em-row](https://github.com/cubiclabs/emml/wiki/em‐row)
 * [em-section](https://github.com/cubiclabs/emml/wiki/em‐section)
