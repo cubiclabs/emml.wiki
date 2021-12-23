@@ -31,6 +31,7 @@ Defines a column within an `<em-row>` tag.
 | color | #000000 |  |
 | css-class |  |  |
 | direction | ltr |  |
+| display| inline-block|  |
 | fluid | true |  |
 | font-family | Arial, sans-serif |  |
 | font-size | 14px |  |
@@ -44,6 +45,7 @@ Defines a column within an `<em-row>` tag.
 | inner-padding-top |  |  |
 | letter-spacing |  |  |
 | line-height | 1 |  |
+| outlook-width | | Width value used solely on Outlook 'ghost' table wrapping the column |
 | padding |  |  |
 | padding-bottom |  |  |
 | padding-left |  |  |
