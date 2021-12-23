@@ -40,6 +40,7 @@ This will expect one or more `<em-column>` as child elements as it contains a 'g
 | outlook-bg-height |  |  |
 | outlook-bg-url |  |  |
 | outlook-bg-width |  |  |
+| outlook-hidden |  | Set to `outlook-hidden="outlook-hidden"` in order to hide from Outlook |
 | outlook-nobgimage | false |  |
 | padding | 20px 0 |  |
 | padding-bottom |  |  |
