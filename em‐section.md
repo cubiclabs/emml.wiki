@@ -25,6 +25,7 @@ This is shorthand for `<em-row section="true">`.
 | outlook-bg-height |  |  |
 | outlook-bg-url |  |  |
 | outlook-bg-width |  |  |
+| outlook-hidden |  | Set to `outlook-hidden="outlook-hidden"` in order to hide from Outlook |
 | outlook-nobgimage | false |  |
 | padding | 20px 0 |  |
 | padding-bottom |  |  |
